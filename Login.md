@@ -1,5 +1,3 @@
-**Login**
-----
   _Basic login for authenticate users._
 
 * **URL**
