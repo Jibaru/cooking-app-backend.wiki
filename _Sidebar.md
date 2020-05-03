@@ -1,7 +1,7 @@
-** Cooking App Wiki **
-* - [Home](https://github.com/Jibaru/cooking-app-backend/wiki)
+## Cooking App Wiki 
+- [Home](https://github.com/Jibaru/cooking-app-backend/wiki)
 
----
+----
 
-** Services **
-* - [Login](https://github.com/Jibaru/cooking-app-backend/wiki/Login)
+## Services
+- [Login](https://github.com/Jibaru/cooking-app-backend/wiki/Login)
