@@ -3,6 +3,7 @@
 
 ## Services
 - [Login](https://github.com/Jibaru/cooking-app-backend/wiki/Login)
+- [Signin](https://github.com/Jibaru/cooking-app-backend/wiki/Signin)
 - Users
   - [Create](https://github.com/Jibaru/cooking-app-backend/wiki/Create-User)
   - [Update](https://github.com/Jibaru/cooking-app-backend/wiki/Update-User)
