@@ -12,3 +12,4 @@
 - Recipes
   - [Create](https://github.com/Jibaru/cooking-app-backend/wiki/Create-Recipe)
   - [Partial Update](https://github.com/Jibaru/cooking-app-backend/wiki/Partial-Update-Recipe)
+  - [Get](https://github.com/Jibaru/cooking-app-backend/wiki/Get-Recipes)
