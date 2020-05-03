@@ -22,4 +22,4 @@
   - [Update](https://github.com/Jibaru/cooking-app-backend/wiki/Update-Score)
 - Favorites
   - [Create](https://github.com/Jibaru/cooking-app-backend/wiki/Create-Favorite)
-  - [Update](https://github.com/Jibaru/cooking-app-backend/wiki/Update-Favorite)
+  - [Update](https://github.com/Jibaru/cooking-app-backend/wiki/Delete-Favorite)
