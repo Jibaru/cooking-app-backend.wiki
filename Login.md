@@ -10,14 +10,14 @@
   
 *  **URL Params**
 
-   **Required:**
- 
-   `email=[string]`<br />
-   `pasword=[string]`
+   none
 
 * **Data Params**
 
-  none
+  **Required:**
+ 
+   `email=[string]`<br />
+   `pasword=[string]`
 
 * **Success Response:**
 
@@ -36,8 +36,6 @@
     ```
  
 * **Error Response:**
-
-  OR
 
   * **Code:** 422 UNPROCESSABLE ENTRY <br />
     **Content:** `{ ok: false, error : "Email Invalid" }`
