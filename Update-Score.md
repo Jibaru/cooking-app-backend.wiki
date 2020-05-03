@@ -20,7 +20,7 @@
 
   **Required:**
    
-   `recipe=[string|integer]`
+   `recipe=[string|integer]`<br />
    `stars=[integer]`
 
   **Optional:**
