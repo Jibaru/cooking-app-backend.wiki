@@ -9,3 +9,5 @@
   - [Update](https://github.com/Jibaru/cooking-app-backend/wiki/Update-User)
   - [Partial Update](https://github.com/Jibaru/cooking-app-backend/wiki/Partial-Update-User)
   - [Get](https://github.com/Jibaru/cooking-app-backend/wiki/Get-Users)
+- Recipes
+  - [Create](https://github.com/Jibaru/cooking-app-backend/wiki/Create-Recipe)
