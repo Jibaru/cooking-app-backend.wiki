@@ -12,7 +12,7 @@
 
    **Required:**
  
-   `email=[string]`
+   `email=[string]`<br />
    `pasword=[string]`
 
 * **Data Params**
