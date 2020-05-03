@@ -17,3 +17,6 @@
   - [Create](https://github.com/Jibaru/cooking-app-backend/wiki/Create-Tag)
   - [Get](https://github.com/Jibaru/cooking-app-backend/wiki/Get-Tag)
   - [Delete](https://github.com/Jibaru/cooking-app-backend/wiki/Delete-Tag)
+- Scores
+  - [Create](https://github.com/Jibaru/cooking-app-backend/wiki/Create-Score)
+  - [Partial Update](https://github.com/Jibaru/cooking-app-backend/wiki/Partial-Update-Recipe)
