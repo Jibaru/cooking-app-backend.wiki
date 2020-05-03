@@ -1,5 +1,5 @@
 ## Cooking App Wiki 
-- [Home](https://github.com/Jibaru/cooking-app-backend/wiki/Cooking-App-Bakend-Documentation)
+- [Home](https://github.com/Jibaru/cooking-app-backend/wiki)
 
 ## Services
 - [Login](https://github.com/Jibaru/cooking-app-backend/wiki/Login)
