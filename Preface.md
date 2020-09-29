@@ -6,6 +6,7 @@ This section contains a description of recipe details.
 - Publish date
 - Title
 - Cuisine
+- Type
 - Description
 - Ingredients
 - Yield (N persons)
@@ -72,6 +73,7 @@ This section contains a description of recipe details.
 - Description
 - Ingredients
 - Equipment
+- Image
 ```
 
 ## Users
@@ -105,14 +107,14 @@ This section contains a description of recipe details.
 - Name
 ```
 
-## Tag
+## Recipe's Tag
 ```
 - Hash
 - Original Name
 - Name
 ```
 
-## Cuisine
+## Recipe's Cuisine
 ```
 - Hash
 - Original Name
@@ -125,4 +127,11 @@ This section contains a description of recipe details.
 - Name
 - Units
 - Value
+```
+
+## Recipe's Type
+```
+- Hash
+- Original Name
+- Name
 ```
