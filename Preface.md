@@ -16,6 +16,8 @@ This section contains a description of recipe details.
 - Image
 - Author
 - Tags
+- Average Rating
+- Personal Rating
 - Nutritional Information
  - Calories
  - Proteins
@@ -65,3 +67,62 @@ This section contains a description of recipe details.
 ```
 
 ## Step
+```
+- Number
+- Description
+- Ingredients
+- Equipment
+```
+
+## Users
+```
+- First Name
+- Last Name
+- Email
+- Role
+- Password
+- Image Profile
+```
+
+## Rating
+```
+- User
+- Recipe
+- Score
+```
+
+## Favorite
+```
+- User
+- Recipe
+- Added Date
+```
+
+## Role
+```
+- Hash
+- Original Name
+- Name
+```
+
+## Tag
+```
+- Hash
+- Original Name
+- Name
+```
+
+## Cuisine
+```
+- Hash
+- Original Name
+- Name
+- Region
+```
+
+## Nutrients
+```
+- Name
+- Units
+- Value
+```
