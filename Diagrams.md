@@ -6,5 +6,10 @@ Made with [ERDPlus](https://erdplus.com/)
 
 ![e-r-diagram](https://i.imgur.com/7G6pbQ2.png)
 
-## Logic Diagram
+## Logical Diagram
 
+![logical-diagram](https://github.com/Jibaru/cooking-app-backend/blob/master/docs/img/logical_diagram.png)
+
+## Physical Diagram
+
+![physical-diagram](https://github.com/Jibaru/cooking-app-backend/blob/master/docs/img/physical_diagram.png)
