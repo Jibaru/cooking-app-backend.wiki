@@ -8,6 +8,8 @@ Made with [ERDPlus](https://erdplus.com/)
 
 ## Logical Diagram
 
+Corregir: Costo en ingredientes??
+Falta descripción en ingredientes.
 ![logical-diagram](https://github.com/Jibaru/cooking-app-backend/blob/master/docs/img/logical_diagram.png)
 
 ## Physical Diagram
