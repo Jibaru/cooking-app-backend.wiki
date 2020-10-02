@@ -10,6 +10,7 @@ Made with [ERDPlus](https://erdplus.com/)
 
 Corregir: Costo en ingredientes??
 Falta descripción en ingredientes y equipment.
+En Instruction Ingredient hace falta indicar la cantidad de ingrediente que se necesita (un numero).
 ![logical-diagram](https://github.com/Jibaru/cooking-app-backend/blob/master/docs/img/logical_diagram.png)
 
 ## Physical Diagram
